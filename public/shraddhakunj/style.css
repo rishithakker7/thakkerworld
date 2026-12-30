@@ -1,0 +1,115 @@
+:root{
+    --color-1: #ec1651;
+    --color-1-dark: #bf0035;
+    --color-2: #0087ca;
+    --section-background-1: #edf6ff;
+    --section-background-2: #fabecf;
+}
+/* generic */
+.section-heading{
+    font-weight: 600;
+    color: var(--color-2);
+}
+.sub-heading{
+    font-weight: 700;
+    color: var(--color-1);
+}
+.section-padding{
+    padding: 50px 0;
+}
+.sec-bg-1{
+    background-color: var(--section-background-1);
+}
+.sec-bg-2{
+    background-color: var(--section-background-2);
+}
+.text-justify{
+    text-align: justify;
+}
+.theme-btn{
+    padding: 5px 40px;
+    border-radius: 0;
+    border: none;
+    background-color: var(--color-1);
+}
+.theme-btn:hover{
+    background-color: var(--color-1-dark);
+}
+/* navbar */
+.navbar-shadow{
+    box-shadow: 0 8px 7px -10px #777 !important;
+}
+.nav-link{
+    padding: 5px 15px;
+    transition: all 0.3s;
+}
+.nav-link.active{
+    background-color: #0087ca;
+    border-radius: 5px;
+    color: #fff !important;
+    padding: 5px 15px;
+}
+
+/* Banner */
+.carousel-control-next,
+.carousel-control-prev{
+    width: 10%;
+}
+
+/* footer */
+.footer-heading{
+    font-size: 22px;
+}
+/* Thank you page */
+.thankyou i {
+    margin-top: 20%;
+    font-size: 4rem;
+    color: #4E9F3D;
+}
+
+.thankyou h1 {
+    font-size: 3rem;
+    font-weight: 500;
+    color: #293d52;
+    margin-bottom: 35px;
+}
+
+.thankyou a {
+    border: none;
+    padding: 10px 50px;
+    background-color: #5554cc;
+    border-radius: 0;
+    transition: 0.5s;
+}
+/* whatsapp float button */
+.my-float {
+    padding: 12px;
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    bottom: 120px;
+    right: 2%;
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 100;
+}
+
+.my-float-phone {
+    padding: 12px;
+    position: fixed;
+    width: 25px;
+    height: 25px;
+    bottom: 60px;
+    right: 2%;
+    background-color: var(--color-2);
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 100;
+}

@@ -1,0 +1,20 @@
+name = "thakkerworld"
+main = "src/worker.mjs"
+compatibility_date = "2026-12-30"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+html_handling = "none"
+not_found_handling = "none"
+run_worker_first = ["/", "/shraddhakunj", "/shraddhakunj/", "/shraddhakunj/contact.php"]
+
+[vars]
+# Set CONTACT_FROM to a verified sending address after mail-provider approval.
+CONTACT_FROM = ""
+
+# Add this binding only after Email Sending is enabled and approved:
+# [[send_email]]
+# name = "EMAIL"
+# allowed_destination_addresses = ["info@thakkerworld.com", "pravin@thakkerworld.com"]
+# remote = true

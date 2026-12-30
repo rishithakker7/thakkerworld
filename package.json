@@ -1,0 +1,9 @@
+{
+  "name": "thakkerworld-migration",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node preview.mjs",
+    "test": "node --test"
+  }
+}
